@@ -1,0 +1,15 @@
+<view class="tabs">
+  <view class="t {{tab==='buy'?'on':''}}" bindtap="switchTab" data-t="buy">我买到的</view>
+  <view class="t {{tab==='sell'?'on':''}}" bindtap="switchTab" data-t="sell">我卖出的</view>
+</view>
+<view wx:for="{{orders}}" wx:key="id" class="card order">
+  <view class="o-title">{{item.itemTitle}}</view>
+  <view class="o-row"><text class="price">￥{{item.price}}</text>
+    <text class="st st{{item.status}}">{{item.stText}}</text></view>
+  <view class="o-row o-btns">
+    <button wx:if="{{item.status===0}}" class="mini ok" bindtap="confirm" data-id="{{item.id}}">确认成交</button>
+    <button wx:if="{{item.status===1}}" class="mini ok" bindtap="finish" data-id="{{item.id}}">完成交易</button>
+    <button wx:if="{{item.status===0 || item.status===1}}" class="mini no" bindtap="cancel" data-id="{{item.id}}">取消订单</button>
+  </view>
+</view>
+<view wx:if="{{!orders.length}}" class="empty">暂无订单</view>

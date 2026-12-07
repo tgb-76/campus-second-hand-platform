@@ -1,0 +1,21 @@
+<swiper wx:if="{{imgs.length}}" class="banner" indicator-dots>
+  <swiper-item wx:for="{{imgs}}" wx:key="*this"><image src="{{item}}" mode="aspectFill" /></swiper-item>
+</swiper>
+<view class="card">
+  <view class="price">￥{{item.price}}</view>
+  <view class="title">{{item.title}}</view>
+  <view class="meta">成色：{{condText}}　发布时间：{{item.publishTime}}</view>
+  <view class="desc">{{item.description}}</view>
+</view>
+<view class="card seller">
+  <image class="avatar" src="/images/placeholder.png" />
+  <view class="s-info">
+    <view>卖家（编号 {{item.sellerId}}）</view>
+    <view class="campus">校园认证用户</view>
+  </view>
+</view>
+<view class="bar">
+  <button class="bar-btn" bindtap="fav">{{favored ? '已收藏' : '收藏'}}</button>
+  <button class="bar-btn" bindtap="chat">联系卖家</button>
+  <button class="btn-green bar-buy" bindtap="buy">￥{{item.price}} 立即购买</button>
+</view>

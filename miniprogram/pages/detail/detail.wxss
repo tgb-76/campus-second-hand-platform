@@ -1,0 +1,12 @@
+.banner { height: 560rpx; }
+.banner image { width: 100%; height: 100%; }
+.price { color: #e64340; font-size: 44rpx; font-weight: bold; }
+.title { font-size: 34rpx; margin: 12rpx 0; }
+.meta { color: #999; font-size: 24rpx; margin-bottom: 16rpx; }
+.desc { color: #666; line-height: 1.7; }
+.seller { display: flex; align-items: center; }
+.avatar { width: 80rpx; height: 80rpx; border-radius: 50%; background: #eee; margin-right: 20rpx; }
+.campus { color: #999; font-size: 24rpx; }
+.bar { position: fixed; bottom: 0; left: 0; right: 0; display: flex; padding: 16rpx 20rpx; background: #fff; }
+.bar-btn { flex: 1; margin-right: 14rpx; font-size: 26rpx; background: #f0f0f0; }
+.bar-buy { flex: 2; }

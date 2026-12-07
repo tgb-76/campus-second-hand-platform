@@ -1,0 +1,7 @@
+.login-box { padding: 120rpx 60rpx; }
+.title { font-size: 56rpx; font-weight: bold; color: #1aad19; text-align: center; }
+.sub { color: #999; text-align: center; margin: 12rpx 0 80rpx; }
+input { background: #fff; border-radius: 12rpx; padding: 24rpx; margin-bottom: 24rpx; }
+button { margin-top: 16rpx; }
+.reg { text-align: center; color: #1aad19; margin-top: 32rpx; font-size: 26rpx; }
+.tip { text-align: center; color: #bbb; font-size: 24rpx; margin-top: 16rpx; }

@@ -1,0 +1,13 @@
+.back { padding: 16rpx 24rpx; color: #1aad19; font-size: 26rpx; }
+.c-row { display: flex; align-items: center; }
+.avatar { width: 88rpx; height: 88rpx; border-radius: 50%; background: #eee; margin-right: 20rpx; }
+.last { color: #999; font-size: 24rpx; margin-top: 6rpx; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chat-box { height: calc(100vh - 110rpx); padding: 20rpx; box-sizing: border-box; }
+.msg { margin-bottom: 20rpx; display: flex; }
+.msg text { max-width: 70%; padding: 16rpx 24rpx; border-radius: 12rpx; background: #fff; word-break: break-all; }
+.msg.me { justify-content: flex-end; }
+.msg.me text { background: #95ec69; }
+.input-bar { position: fixed; bottom: 0; left: 0; right: 0; display: flex; padding: 16rpx 20rpx; background: #fff; align-items: center; }
+.input-bar input { flex: 1; background: #f0f0f0; border-radius: 10rpx; padding: 14rpx 20rpx; }
+.send { margin-left: 16rpx; font-size: 26rpx; padding: 0 30rpx; line-height: 2.4; }
+.empty { text-align: center; color: #bbb; padding: 100rpx 0; }

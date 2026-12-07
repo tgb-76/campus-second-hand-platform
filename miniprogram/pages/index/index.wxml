@@ -1,0 +1,18 @@
+<view class="search">
+  <input placeholder="搜索闲置物品" value="{{kw}}" bindconfirm="onSearch" confirm-type="search" />
+</view>
+<scroll-view scroll-x class="cats">
+  <view class="cat {{curCat===0?'on':''}}" bindtap="pickCat" data-id="0">全部</view>
+  <view wx:for="{{cats}}" wx:key="id" class="cat {{curCat===item.id?'on':''}}" bindtap="pickCat" data-id="{{item.id}}">{{item.name}}</view>
+</scroll-view>
+<view class="grid">
+  <view wx:for="{{items}}" wx:key="id" class="item-card" bindtap="goDetail" data-id="{{item.id}}">
+    <image src="{{item.images}}" mode="aspectFill" lazy-load />
+    <view class="it-title">{{item.title}}</view>
+    <view class="it-bottom">
+      <text class="price">￥{{item.price}}</text>
+      <text class="cond">{{item.condText}}</text>
+    </view>
+  </view>
+</view>
+<view wx:if="{{!items.length}}" class="empty">暂无在售物品</view>

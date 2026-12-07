@@ -1,0 +1,22 @@
+<block wx:if="{{!to}}">
+  <view wx:for="{{contacts}}" wx:key="other" class="card c-row" bindtap="openChat" data-o="{{item}}">
+    <image class="avatar" src="/images/placeholder.png" />
+    <view class="c-info">
+      <view>用户 {{item.other}}</view>
+    </view>
+  </view>
+  <view wx:if="{{!contacts.length}}" class="empty">暂无私信，去物品详情联系卖家吧</view>
+</block>
+<block wx:else>
+  <view class="back" bindtap="back">‹ 返回会话列表</view>
+  <scroll-view scroll-y class="chat-box" scroll-into-view="b{{msgs.length}}">
+    <view wx:for="{{msgs}}" wx:key="index" class="msg {{item.fromId===myId?'me':''}}">
+      <text>{{item.content}}</text>
+    </view>
+    <view id="b{{msgs.length}}"></view>
+  </scroll-view>
+  <view class="input-bar">
+    <input value="{{txt}}" bindinput="onInput" confirm-type="send" bindconfirm="send" placeholder="输入消息…" />
+    <button class="btn-green send" bindtap="send">发送</button>
+  </view>
+</block>

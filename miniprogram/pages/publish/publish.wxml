@@ -1,0 +1,17 @@
+<view class="card">
+  <view class="imgs">
+    <image wx:for="{{imgs}}" wx:key="*this" src="{{item}}" mode="aspectFill" bindtap="delImg" data-i="{{index}}" />
+    <view wx:if="{{imgs.length < 3}}" class="add" bindtap="choose">＋</view>
+  </view>
+  <view class="tip-txt">点击图片可删除，最多3张</view>
+  <input placeholder="物品标题" data-k="title" bindinput="onInput" />
+  <input placeholder="价格（元）" type="digit" data-k="price" bindinput="onInput" />
+  <picker range="{{conds}}" bindchange="pickCond">
+    <view class="picker">成色：{{conds[cond] || '请选择'}}</view>
+  </picker>
+  <picker range="{{cats}}" range-key="name" bindchange="pickCat">
+    <view class="picker">分类：{{catName || '请选择'}}</view>
+  </picker>
+  <textarea placeholder="描述一下物品的情况、转让原因等" data-k="description" bindinput="onInput" />
+  <button class="btn-green" bindtap="submit">发布</button>
+</view>

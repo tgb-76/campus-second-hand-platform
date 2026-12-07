@@ -1,0 +1,9 @@
+<view class="login-box">
+  <view class="title">校园二手</view>
+  <view class="sub">让闲置物品流动起来</view>
+  <input placeholder="学号" value="{{username}}" data-k="username" bindinput="onInput" />
+  <input placeholder="密码" password value="{{password}}" data-k="password" bindinput="onInput" />
+  <button class="btn-green" bindtap="doLogin">登 录</button>
+  <view class="reg" bindtap="toggleReg">{{ isReg ? '已有账号？去登录' : '没有账号？注册' }}</view>
+  <view class="tip">测试账号：2022001 / 123456</view>
+</view>

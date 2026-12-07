@@ -1,0 +1,13 @@
+.tabs { display: flex; background: #fff; }
+.t { flex: 1; text-align: center; padding: 24rpx; color: #666; }
+.t.on { color: #1aad19; border-bottom: 4rpx solid #1aad19; }
+.o-title { font-size: 30rpx; margin-bottom: 12rpx; }
+.o-row { display: flex; justify-content: space-between; align-items: center; }
+.price { color: #e64340; font-weight: bold; }
+.st { font-size: 24rpx; }
+.st0 { color: #faad14; } .st1 { color: #1aad19; } .st2 { color: #999; } .st3 { color: #bbb; }
+.o-btns { margin-top: 20rpx; justify-content: flex-end; }
+.mini { font-size: 24rpx; padding: 4rpx 24rpx; margin: 0 0 0 16rpx; line-height: 2; }
+.mini.ok { background: #1aad19; color: #fff; }
+.mini.no { background: #eee; color: #666; }
+.empty { text-align: center; color: #bbb; padding: 100rpx 0; }
